@@ -23,7 +23,7 @@ public class SecurityConfig {
         return http
                 .csrf(ServerHttpSecurity.CsrfSpec::disable) // Disable CSRF for simplicity
                 .authorizeExchange(exchange -> exchange
-                        .pathMatchers("/api/auth/**").permitAll()  // Allow login/signup APIs
+                        .pathMatchers("/auth-service/api/auth/**").permitAll()
                         .anyExchange().authenticated()             // Secure others
                 )
                 .addFilterAt(jwtAuthFilter, SecurityWebFiltersOrder.AUTHENTICATION) // Register custom filter

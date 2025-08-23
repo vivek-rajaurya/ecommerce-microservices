@@ -17,6 +17,7 @@ public class AuthController {
 
     @PostMapping("/signup")
     public ResponseEntity<?> register(@RequestBody SignupRequest request) {
+        System.out.println("Inside Auth Controller");
         return ResponseEntity.ok(authService.registerUser(request));
     }
 

@@ -1,0 +1,14 @@
+package com.user_service.controller;
+
+import com.user_service.entity.Role;
+import lombok.Data;
+
+import java.util.Set;
+
+@Data
+public class SignupRequest {
+    private String username;
+    private String password;
+    private String email;
+    private Set<String> roles;
+}
